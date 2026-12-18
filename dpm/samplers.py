@@ -1,6 +1,6 @@
 # The 8 algorithms of Neal (2000). The state is c (classes) and phi (class parameters), or theta for 1 and 6.
 
-from utils import *
+from dpm.utils import *
 
 ## Algorithm 4 ##
 
